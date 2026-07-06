@@ -1,0 +1,43 @@
+@import url("./base/reset.css");
+@import url("./base/variables.css");
+
+@import url("./utilities/layout.css");
+@import url("./utilities/flex.css");
+@import url("./utilities/text.css");
+@import url("./utilities/effects.css");
+
+@import url("./components/button.css");
+@import url("./components/card.css");
+@import url("./components/form.css");
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(135deg, rgba(15, 118, 110, 0.08), transparent 36%),
+    linear-gradient(315deg, rgba(79, 70, 229, 0.08), transparent 34%),
+    var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+  text-decoration: underline;
+}
+
+img,
+svg {
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+::selection {
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom CSS Demo</title>
+    <link href="styles/app.css" rel="stylesheet" />
+</head>
+<body>
+    <main class="container section">
+        <section class="stack fade-in">
+            <div class="stack">
+                <p class="text-sm text-primary font-bold">Custom CSS</p>
+                <h1 class="text-3xl leading-tight">This is my home page</h1>
+                <p class="text-muted text-lg">
+                    A simple page using the new custom stylesheet structure.
+                </p>
+            </div>
+
+            <div class="grid grid-2">
+                <article class="card hover-lift">
+                    <div class="card-body stack">
+                        <h2 class="card-title">Reusable Components</h2>
+                        <p class="text-muted">
+                            Buttons, cards, and forms are split into component files.
+                        </p>
+                        <div class="cluster">
+                            <a class="btn" href="#">Primary</a>
+                            <a class="btn btn-outline" href="#">Outline</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-body">
+                        <form class="form">
+                            <div class="field">
+                                <label class="label" for="name">Name</label>
+                                <input class="input" id="name" type="text" placeholder="Your name">
+                            </div>
+                            <div class="field">
+                                <label class="label" for="message">Message</label>
+                                <textarea class="textarea" id="message" placeholder="Write something"></textarea>
+                            </div>
+                            <button class="btn btn-full" type="button">Send</button>
+                        </form>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
